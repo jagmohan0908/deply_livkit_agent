@@ -1,0 +1,22 @@
+[
+  {
+    "phone": "+919876543210",
+    "patient_encounter": "PE-2026-00412",
+    "order_id": "ORD-2026-0129",
+    "sales_invoice": "PINV-2026-0098",
+    "customer_name": "Rajesh Kumar",
+    "items": "Chandraprabha Vati (Qty: 2), Gokshuradi Guggulu (Qty: 1)",
+    "amount": "₹1,450",
+    "delivery_address": "Sector 62, Noida, Uttar Pradesh, 201301"
+  },
+  {
+    "phone": "+919999999999",
+    "patient_encounter": "PE-2026-99999",
+    "order_id": "ORD-2026-9999",
+    "sales_invoice": "PINV-2026-9999",
+    "customer_name": "Amit Sharma",
+    "items": "Ashwagandha (Qty: 1)",
+    "amount": "₹600",
+    "delivery_address": "Indiranagar, Bengaluru, Karnataka, 560038"
+  }
+]

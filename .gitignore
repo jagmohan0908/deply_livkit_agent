@@ -1,0 +1,44 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.secrets
+*.secrets.*
+creds.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs, runtime state, local queues
+*.log
+*.pid
+*.screen.log
+failed_leads.jsonl
+KMS/logs/
+
+# OS/editor metadata
+.DS_Store
+*Zone.Identifier
+.idea/
+.vscode/
+
+# Node/frontend local artifacts
+node_modules/
+.next/
+out/
+coverage/
